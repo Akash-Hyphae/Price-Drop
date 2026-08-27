@@ -1,0 +1,6 @@
+{
+  "name": "PriceDrop",
+  "description": "Discover real price drops across Amazon India and Flipkart with automatic price reduction tracking, discount history, and affiliate deal discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
